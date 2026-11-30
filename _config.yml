@@ -8,25 +8,25 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Tingji Tao/ Personal Homepage"
+title                    : "Tingji Tao"
 title_separator          : "-"
 name                     : &name "Tingji Tao"
-description              : &description "a 4th year student at UTSC"
+description              : &description "Applied statistics, data science, and reproducible analysis."
 url                      : "https://taotingji.github.io" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "tingji1212/taotingji.github.io"
+repository               : "Taotingji/taotingji.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "tingji photo.png"
+  avatar           : "tingji-tao-portrait.jpg"
   name             : "Tingji Tao"
   pronouns         : "He/his" # example: "she/her"  
-  bio              : "4th year Student at UTSC"
-  location         : "Toronto"
-  employer         : "University of Toronto Scarborough"
+  bio              : "M.S. in Statistical Practice at Boston University"
+  location         : "Boston, MA"
+  employer         : "Boston University"
   uri              : "https://taotingji.github.io" # URL
   email            : "tao021212@hotmail.com" 
 
@@ -44,7 +44,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "taotingji.github.io/"
+  github           : "Taotingji"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -58,12 +58,12 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "tingji-tao-95508a251"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
   soundcloud       : # Username
-  steam            : "tao021212" # Username
+  steam            : # Username
   telegram         : # URL
   tumblr           : # Username
   twitter          : # Username for X / Twitter
@@ -117,7 +117,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -157,6 +157,21 @@ include:
   - _pages
   - files
 exclude:
+  - _posts
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/publications.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/year-archive.html
+  - "images/tingji photo.png"
+  - "images/Wechat QRcode.jpg"
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -213,16 +228,16 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
