@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: single
 title: "CV"
 permalink: /cv/
 author_profile: true
@@ -7,58 +7,37 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+- **Boston University** · M.S. in Statistical Practice, 2025–present
+- **University of Toronto** · Honours B.Sc. in Mathematics and Statistics, 2025
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Experience
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**Graduate Teaching Assistant · Boston University**
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+Fall 2026. Lead discussion sections and office hours for Elementary Statistics and Calculus II, and prepare practice problems and teaching materials.
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+**Data Analysis Intern · Pensieve Health**
+
+Summer–fall 2026. Built reusable R Markdown reports for cohort exploration, documented data quality checks, and compared biomarker coverage across publicly documented biobanks.
+
+**Graduate Statistical Consultant · Boston University**
+
+2025–2026. Worked with research and industry teams to define questions, check data and methods, and communicate results in reports and presentations.
+
+**Research Assistant · Boston University, College of Communication**
+
+2025–2026. Built an NLP workflow for analyzing patterns in financial news coverage using transformer models and sentence embeddings.
+
+**Machine Learning Intern · Huawei Technologies**
+
+2024. Worked on a customer support chatbot and evaluated machine-learning models through validation and tuning.
+
+## Methods and tools
+
+- **Tools:** R, R Markdown, Shiny, Python, SQL, Git
+- **Methods:** regression and generalized additive models, model validation, time-series forecasting, simulation, and difference-in-differences
+- **Practice:** reproducible reporting, data quality checks, and communicating results to nontechnical audiences
+
+See examples in [Selected Projects]({{ '/portfolio/' | relative_url }}).
