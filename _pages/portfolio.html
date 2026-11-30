@@ -1,14 +1,30 @@
 ---
-layout: archive
-title: "Portfolio"
+layout: single
+title: "Selected Projects"
 permalink: /portfolio/
 author_profile: true
 ---
+<p>Three examples of how I work with public or simulated data, from defining an indicator to testing what a model can support.</p>
 
-{% include base_path %}
+<section aria-labelledby="nantucket">
+  <h2 id="nantucket">Housing Affordability in Nantucket County</h2>
+  <p><strong>Public data · R · Shiny</strong></p>
+  <p>I built an interactive dashboard from American Community Survey five-year estimates ending in 2014–2023. It brings together home values, household income, seasonal housing, and age structure. I documented each indicator, including why an annualized rent-to-income ratio computed from county medians does not measure the share of individual households that are cost-burdened.</p>
+</section>
 
+<section aria-labelledby="nyc">
+  <h2 id="nyc">Crash Severity and Collision Counts in New York City</h2>
+  <p><strong>Public data · Predictive modeling · Time series</strong></p>
+  <p>I compared logistic and generalized additive models with cross-validation, using AUC and the Brier score for different aspects of predictive performance. I then compared forecasts of monthly collision counts on holdout periods before and after the disruption around 2020. The forecast comparison describes those periods and does not establish a permanent shift.</p>
+  <figure>
+    <img src="{{ '/images/nyc-crash-severity.png' | relative_url }}" alt="Bar chart comparing the proportion of reported collisions involving injury or fatality across vehicle categories." loading="lazy" decoding="async">
+    <figcaption>Injury or fatality among reported collisions, by vehicle category. These proportions do not measure risk per trip or mile.</figcaption>
+  </figure>
+  <p><a href="https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95">NYC Open Data: Motor Vehicle Collisions</a></p>
+</section>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+<section aria-labelledby="did">
+  <h2 id="did">Marketing Effect Estimation with Nonlinear Trends</h2>
+  <p><strong>Team project · Simulation · Causal inference</strong></p>
+  <p>We simulated treatment selection in a panel of streaming users and compared standard difference-in-differences with linear adjustment, inverse-probability weighting, and a generalized additive outcome model. Because the simulated effect was known, we could compare bias directly and see how the comparison depended on the assumptions built into each scenario.</p>
+</section>
